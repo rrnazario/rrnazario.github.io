@@ -150,6 +150,36 @@ a:focus-visible {
 .link-samba { background-color: var(--color-samba); }
 .link-youtube { background-color: var(--color-youtube); }
 
+/* Language toggle */
+
+.lang-toggle {
+    position: fixed;
+    top: 16px;
+    right: 16px;
+    padding: 6px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 999px;
+    background-color: var(--color-card);
+    color: var(--color-text);
+    font: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    cursor: pointer;
+    box-shadow: var(--shadow-soft);
+    transition: transform 0.2s, background-color 0.2s;
+}
+
+.lang-toggle:hover {
+    background-color: #f3f4f6;
+    transform: translateY(-1px);
+}
+
+.lang-toggle:focus-visible {
+    outline: 3px solid var(--color-text);
+    outline-offset: 3px;
+}
+
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,
